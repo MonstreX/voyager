@@ -29,7 +29,7 @@
   "require-dev": {
     "phpunit/phpcov": "^9.0",
     "phpunit/phpunit": "^10.5|^11.0",
-    "laravel/framework": "^11.0|^12.0",
+    "laravel/framework": "^12.74",
     "orchestra/testbench": "^9.0|^10.0"
   },
   "autoload": {
